@@ -1,0 +1,11 @@
+# Data video mentah yang diabaikan (.gitignore dari diagram)
+data/eyesclosed
+data/normal
+data/yawning
+
+# File data hasil preprocess
+dataset/
+
+# File-file cache Python
+__pycache__/
+*.pyc
